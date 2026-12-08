@@ -1,0 +1,6 @@
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\bin\Debug\labManagementDataBase.dacpac
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\bin\Debug\labManagementDataBase.dll
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\bin\Debug\labManagementDataBase.pdb
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.sqlproj.AssemblyReference.cache
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.dll
+C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.pdb

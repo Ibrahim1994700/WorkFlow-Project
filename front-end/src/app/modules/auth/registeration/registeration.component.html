@@ -1,0 +1,317 @@
+<section class="register-page" dir="rtl">
+  <div class="register-layout">
+
+    <!-- ==================== Registration Form ==================== -->
+    <div class="form-card">
+      <div class="form-heading">
+        <div class="title-row">
+          <span class="title-icon">
+            <i class="bi bi-person-plus"></i>
+          </span>
+
+          <h1>إنشاء حساب جديد</h1>
+        </div>
+
+        <p>أنشئ حسابك للوصول إلى خدمات مختبرات الحكمة بسهولة وأمان</p>
+      </div>
+
+      <form class="register-form" (submit)="$event.preventDefault()">
+
+        <!-- Name and Phone -->
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="fullName">الاسم الكامل</label>
+
+              <div class="input-wrapper">
+                <i class="bi bi-person input-icon right-icon"></i>
+
+                <input
+                  id="fullName"
+                  type="text"
+                  class="form-control"
+                  placeholder="أدخل اسمك الكامل"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="phone">رقم الجوال</label>
+
+              <div class="phone-wrapper">
+                <i class="bi bi-telephone phone-icon"></i>
+
+                <input
+                  id="phone"
+                  type="tel"
+                  class="form-control"
+                  placeholder="5XXXXXXXX"
+                />
+
+                <button
+                  type="button"
+                  class="country-code"
+                  aria-label="اختيار مفتاح الدولة"
+                >
+                  <span>+966</span>
+                  <i class="bi bi-chevron-down"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="field-group">
+          <label for="email">البريد الإلكتروني</label>
+
+          <div class="input-wrapper">
+            <i class="bi bi-envelope input-icon right-icon"></i>
+
+            <input
+              id="email"
+              type="email"
+              class="form-control email-input"
+              placeholder="example@mail.com"
+            />
+          </div>
+        </div>
+
+        <!-- Passwords -->
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="password">كلمة المرور</label>
+
+              <div class="input-wrapper password-wrapper">
+                <i class="bi bi-lock input-icon right-icon"></i>
+
+                <input
+                  id="password"
+                  #passwordInput
+                  type="password"
+                  class="form-control"
+                  placeholder="أدخل كلمة المرور"
+                />
+
+                <button
+                  type="button"
+                  class="password-toggle"
+                  aria-label="إظهار أو إخفاء كلمة المرور"
+                  (click)="
+                    passwordInput.type =
+                      passwordInput.type === 'password' ? 'text' : 'password'
+                  "
+                >
+                  <i
+                    class="bi"
+                    [class.bi-eye-slash]="passwordInput.type === 'password'"
+                    [class.bi-eye]="passwordInput.type === 'text'"
+                  ></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="confirmPassword">تأكيد كلمة المرور</label>
+
+              <div class="input-wrapper password-wrapper">
+                <i class="bi bi-lock input-icon right-icon"></i>
+
+                <input
+                  id="confirmPassword"
+                  #confirmPasswordInput
+                  type="password"
+                  class="form-control"
+                  placeholder="أعد إدخال كلمة المرور"
+                />
+
+                <button
+                  type="button"
+                  class="password-toggle"
+                  aria-label="إظهار أو إخفاء تأكيد كلمة المرور"
+                  (click)="
+                    confirmPasswordInput.type =
+                      confirmPasswordInput.type === 'password'
+                        ? 'text'
+                        : 'password'
+                  "
+                >
+                  <i
+                    class="bi"
+                    [class.bi-eye-slash]="
+                      confirmPasswordInput.type === 'password'
+                    "
+                    [class.bi-eye]="confirmPasswordInput.type === 'text'"
+                  ></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="password-note">
+          يجب أن تحتوي على 8 أحرف على الأقل وتتضمن حرفاً كبيراً ورقماً ورمزاً
+        </p>
+
+        <!-- Birth Date and Gender -->
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="birthDate">تاريخ الميلاد</label>
+
+              <div class="input-wrapper">
+                <i class="bi bi-calendar3 input-icon right-icon"></i>
+
+                <input
+                  id="birthDate"
+                  #birthDate
+                  type="text"
+                  class="form-control"
+                  placeholder="اختر تاريخ الميلاد"
+                  (focus)="birthDate.type = 'date'"
+                  (blur)="
+                    birthDate.value
+                      ? (birthDate.type = 'date')
+                      : (birthDate.type = 'text')
+                  "
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="field-group">
+              <label for="gender">الجنس</label>
+
+              <div class="select-wrapper">
+                <i class="bi bi-people select-main-icon"></i>
+
+                <select id="gender" class="form-select">
+                  <option value="" selected disabled>اختر الجنس</option>
+                  <option value="male">ذكر</option>
+                  <option value="female">أنثى</option>
+                </select>
+
+                <i class="bi bi-chevron-down select-arrow"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terms -->
+        <div class="terms-row">
+          <label class="custom-checkbox">
+            <input type="checkbox" />
+
+            <span class="checkmark"></span>
+          </label>
+
+          <p>
+            أوافق على
+            <a href="#">الشروط والأحكام</a>
+            <span>و</span>
+            <a href="#">سياسة الخصوصية</a>
+          </p>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="create-account-btn">
+          إنشاء الحساب
+        </button>
+
+        <div class="login-row">
+          <span>لديك حساب بالفعل؟</span>
+          <a href="#">تسجيل الدخول</a>
+        </div>
+      </form>
+    </div>
+
+    <!-- ==================== Benefits Card ==================== -->
+    <aside class="benefits-card">
+      <div class="benefits-heading">
+        <span class="small-title">مع مختبرات الحكمة</span>
+
+        <h2>عنايتك أسهل... وخدماتنا أقرب</h2>
+
+        <span class="blue-line"></span>
+
+        <p>
+          أنشئ حسابك اليوم واستفد من تجربة رقمية متكاملة<br />
+          مصممة لرعايتك وراحة بالك.
+        </p>
+      </div>
+
+      <div class="laboratory-visual mb-4">
+        <img
+        src="../../../assets/img/rejestration.png"
+          alt="مختبرات الحكمة"
+        />
+      </div>
+
+      <div class="features-list">
+
+        <article class="feature-item">
+          <div class="feature-icon blue">
+            <i class="bi bi-calendar2-check"></i>
+          </div>
+
+          <div class="feature-content">
+            <h3>حجز التحاليل بسهولة</h3>
+            <p>احجز التحاليل التي تحتاجها في دقائق وبخطوات بسيطة.</p>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <div class="feature-icon green">
+            <i class="bi bi-house-door"></i>
+          </div>
+
+          <div class="feature-content">
+            <h3>سحب منزلي</h3>
+            <p>خدمة سحب عينات من المنزل في الوقت المناسب لك.</p>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <div class="feature-icon purple">
+            <i class="bi bi-eyedropper"></i>
+          </div>
+          <p>ات من المنزل في الوقت المناسب لك.</p>
+        </article>
+
+        <article class="feature-item">
+          <div class>
+
+          <div class="feature-content">
+            <h3>متابعة النتائج</h3>
+            <p>اطلع على نتائج تحاليلك فور اعتمادها مع تنبيهات فورية.</p>
+          </div>
+          </div>
+        </article>
+
+        <article class="feature-item">
+          <div class="feature-icon orange">
+            <i class="bi bi-people"></i>
+          </div>
+
+          <div class="feature-content">
+            <h3>حساب عائلي</h3>
+            <p>أضف أفراد عائلتك وأدر حساباتهم من مكان واحد.</p>
+          </div>
+        </article>
+        
+
+      <div class="security-message">
+        <i class="bi bi-shield-check"></i>
+        <span>بياناتك محمية وآمنة معنا</span>
+      </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
