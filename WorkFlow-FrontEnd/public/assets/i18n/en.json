@@ -1,0 +1,65 @@
+{
+  "HEADER": {
+    "BRAND_TITLE": "WorkFlow",
+    "BRAND_SUBTITLE": "EMPLOYEE PORTAL",
+    "HELP": "Help"
+  },
+  "FOOTER": {
+    "RIGHTS": "All rights reserved."
+  },
+  "SIDEBAR": {
+    "NAVIGATION": "Main navigation",
+    "DASHBOARD": "Dashboard",
+    "EMPLOYEE_REQUESTS": "Employee Requests",
+    "APPROVALS": "Approvals",
+    "SALARY_SLIP": "Salary Slip",
+    "REQUESTS": "Requests",
+    "EMPLOYEE_INFORMATION": "Employee Information",
+    "LOGOUT": "Logout",
+    "COLLAPSE": "Collapse sidebar",
+    "EXPAND": "Expand sidebar",
+    "OPEN": "Open navigation",
+    "CLOSE": "Close navigation"
+  },
+  "DASHBOARD": {
+    "TITLE": "Operational Dashboard",
+    "DESCRIPTION": "Operational performance and laboratory service analytics",
+    "TOTAL_REQUESTS": "Total Requests",
+    "SAMPLES_COLLECTED": "Samples Collected",
+    "AVERAGE_WAIT": "Average Waiting Time",
+    "REJECTION_RATE": "Rejection Rate",
+    "HOME_VISITS": "Home Visits",
+    "DAILY_REVENUE": "Daily Revenue",
+    "NEED_COMPREHENSION": "Need Comprehension",
+    "APPROVED_BY_YOU": "Approved By You",
+    "REJECTED_BY_YOU": "Rejected By You",
+    "NEED_APPROVE": "Need Approve",
+    "QUICK_ACCESS": "Quick Access",
+    "REQUEST_INFO": "Request Info",
+    "ACCEPTANCE_REJECTION": "Rate of Acceptance and Rejection",
+    "TOTAL": "Total",
+    "ACCEPTED": "Accepted",
+    "REJECTED": "Rejected",
+    "PENDING": "Pending",
+    "MINUTES": "minutes",
+    "YESTERDAY": "vs. yesterday"
+  },
+  "EMPLOYEE_REQUESTS": {
+    "TITLE": "Employee Requests",
+    "DESCRIPTION": "Requests matching the selected status",
+    "BACK": "Back to dashboard",
+    "EMPTY_TITLE": "No requests found",
+    "EMPTY_DESCRIPTION": "There are no employee requests in this status yet."
+  },
+  "REQUESTS_CHART": {
+    "TITLE": "Most Frequently Used Requests",
+    "DESCRIPTION": "Request statistics for recent months",
+    "SERIES": "Chart series. Select a series to show or hide it.",
+    "ANNUAL_LEAVE": "Annual leave request",
+    "LEAVE": "Leave request",
+    "ADVANCE": "Salary advance request",
+    "MAINTENANCE": "Maintenance order request",
+    "CLEARANCE": "Clearance form",
+    "WORK_RESUMPTION": "Return-to-work request"
+  }
+}

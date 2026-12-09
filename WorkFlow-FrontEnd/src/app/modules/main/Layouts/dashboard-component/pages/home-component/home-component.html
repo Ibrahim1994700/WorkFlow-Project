@@ -1,0 +1,102 @@
+<section class="reports-page" >
+  <div class="page-heading">
+    <div>
+      <h1><i class="bi bi-graph-up-arrow"></i> {{ 'DASHBOARD.TITLE' | translate }}</h1>
+      <p>{{ 'DASHBOARD.DESCRIPTION' | translate }}</p>
+    </div>
+  </div>
+
+  <div class="metrics-grid">
+    <button
+      type="button"
+      class="metric-card"
+      *ngFor="let metric of metrics"
+      [ngClass]="metric.tone"
+      (click)="openRequests(metric.status)"
+      [attr.aria-label]="(metric.title | translate) + ': ' + metric.value"
+    >
+      <div class="metric-icon" [ngClass]="metric.tone" aria-hidden="true">
+        <i class="bi" [ngClass]="metric.icon"></i>
+      </div>
+      <div class="metric-copy">
+        <h3>{{ metric.title | translate }}</h3>
+        <div class="metric-value">{{ metric.value }}</div>
+      </div>
+      <i class="bi bi-chevron-right metric-arrow" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <section class="dashboard-panels">
+    <app-most-used-requests></app-most-used-requests>
+
+    <div class="dashboard-side-panels">
+      <article class="dashboard-panel quick-access-card">
+        <div class="panel-heading">
+          <div class="panel-icon quick-icon" aria-hidden="true">
+            <i class="bi bi-lightning-charge-fill"></i>
+          </div>
+          <h2>{{ 'DASHBOARD.QUICK_ACCESS' | translate }}</h2>
+        </div>
+
+        <div class="quick-access-grid">
+          <button
+            type="button"
+            class="quick-access-item"
+            *ngFor="let item of quickAccessItems"
+            (click)="openQuickAccess(item)"
+            [attr.aria-label]="item.title | translate"
+          >
+            <span class="quick-access-illustration" [ngClass]="item.tone" aria-hidden="true">
+              <i class="bi" [ngClass]="item.icon"></i>
+              <i
+                *ngIf="item.id === 'request-info'"
+                class="bi bi-search quick-access-search"
+              ></i>
+            </span>
+            <span class="quick-action-link" [ngClass]="item.tone">
+              <span>{{ item.title | translate }}</span>
+              <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </span>
+          </button>
+        </div>
+      </article>
+
+      <article class="dashboard-panel acceptance-card">
+        <div class="panel-heading">
+          <div class="panel-icon rate-icon" aria-hidden="true">
+            <i class="bi bi-pie-chart-fill"></i>
+          </div>
+          <h2>{{ 'DASHBOARD.ACCEPTANCE_REJECTION' | translate }}</h2>
+        </div>
+
+        <div class="acceptance-content">
+          <div
+            class="acceptance-chart-wrap"
+            role="img"
+            [attr.aria-label]="'DASHBOARD.ACCEPTANCE_REJECTION' | translate"
+          >
+            <p-chart
+              *ngIf="data && options"
+              type="doughnut"
+              [data]="data"
+              [options]="options"
+            />
+            <div class="donut-center" aria-hidden="true">
+              <span>{{ 'DASHBOARD.TOTAL' | translate }}</span>
+              <strong>{{ totalRequestRate }}</strong>
+            </div>
+          </div>
+
+          <div class="acceptance-legend">
+            <div class="acceptance-legend-item" *ngFor="let item of acceptanceMetrics">
+              <span class="legend-dot" [ngClass]="item.tone" aria-hidden="true"></span>
+              <span>{{ item.label | translate }}</span>
+              <strong>{{ item.value }}</strong>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+</section>

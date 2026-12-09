@@ -1,0 +1,114 @@
+.topbar {
+    height: 82px;
+    background: rgba(255, 255, 255, 0.92);
+    border-bottom: 1px solid #e7edf6;
+    display: flex;
+    align-items: center;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+/* تعديل حجم اللوجو */
+.brand-mark {
+    width: 50px;
+    height: 50px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: linear-gradient(145deg, #287df1, #1455bc);
+    color: #fff;
+    font-size: 23px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    /* المسافة بين الصورة والنص */
+    text-decoration: none;
+}
+
+.brand-text h1 {
+    font-size: 22px;
+    font-weight: 800;
+    margin: 0;
+    color: #133E78;
+}
+
+.brand-text p {
+    font-size: 12px;
+    font-weight: 700;
+    margin: 0;
+    color: #2E6FB2;
+}
+
+.btn-light-soft {
+    height: 42px;
+    border: 1px solid #e2eaf5;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #244a7a;
+    padding: 0 15px;
+    font-weight: 700;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.btn-light-soft.active {
+    background: #eaf3ff;
+    border-color: #c9dcf9;
+    color: #1766c2;
+}
+
+@media (max-width: 575px) {
+    .topbar {
+        height: auto;
+        min-height: 72px;
+        padding: 10px 0;
+    }
+
+    .topbar .container-fluid {
+        padding-inline: 12px !important;
+    }
+
+    .brand-mark {
+        width: 42px;
+        height: 42px;
+    }
+
+    .brand-text h1 {
+        font-size: 17px;
+    }
+
+    .brand-text p {
+        font-size: 9px;
+    }
+
+    .btn-light-soft {
+        width: 40px;
+        padding: 0;
+        justify-content: center;
+    }
+
+    .top-actions > .btn-light-soft:first-child span {
+        display: none;
+    }
+
+    .lang-btn span {
+        display: none;
+    }
+}
+
+.btn-light-soft i {
+    font-size: 14px;
+}
+
+.btn-light-soft .arrow-icon {
+    font-size: 11px;
+}

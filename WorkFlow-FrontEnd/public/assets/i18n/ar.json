@@ -1,0 +1,65 @@
+{
+  "HEADER": {
+    "BRAND_TITLE": "ورك فلو",
+    "BRAND_SUBTITLE": "بوابة الموظفين",
+    "HELP": "مساعدة"
+  },
+  "FOOTER": {
+    "RIGHTS": "جميع الحقوق محفوظة."
+  },
+  "SIDEBAR": {
+    "NAVIGATION": "القائمة الرئيسية",
+    "DASHBOARD": "لوحة التحكم",
+    "EMPLOYEE_REQUESTS": "طلبات الموظفين",
+    "APPROVALS": "الموافقات",
+    "SALARY_SLIP": "قسيمة الراتب",
+    "REQUESTS": "الطلبات",
+    "EMPLOYEE_INFORMATION": "معلومات الموظف",
+    "LOGOUT": "تسجيل الخروج",
+    "COLLAPSE": "تصغير القائمة الجانبية",
+    "EXPAND": "توسيع القائمة الجانبية",
+    "OPEN": "فتح القائمة",
+    "CLOSE": "إغلاق القائمة"
+  },
+  "DASHBOARD": {
+    "TITLE": "لوحة العمليات",
+    "DESCRIPTION": "تحليلات الأداء التشغيلي وخدمات المختبر",
+    "TOTAL_REQUESTS": "إجمالي الطلبات",
+    "SAMPLES_COLLECTED": "العينات المجمعة",
+    "AVERAGE_WAIT": "متوسط وقت الانتظار",
+    "REJECTION_RATE": "نسبة الرفض",
+    "HOME_VISITS": "الزيارات المنزلية",
+    "DAILY_REVENUE": "الإيراد اليومي",
+    "NEED_COMPREHENSION": "بانتظار استكمال البيانات",
+    "APPROVED_BY_YOU": "تمت الموافقة بواسطتك",
+    "REJECTED_BY_YOU": "تم الرفض بواسطتك",
+    "NEED_APPROVE": "بانتظار موافقتك",
+    "QUICK_ACCESS": "الوصول السريع",
+    "REQUEST_INFO": "معلومات الطلب",
+    "ACCEPTANCE_REJECTION": "معدل القبول والرفض",
+    "TOTAL": "الإجمالي",
+    "ACCEPTED": "المقبولة",
+    "REJECTED": "المرفوضة",
+    "PENDING": "المعلقة",
+    "MINUTES": "دقيقة",
+    "YESTERDAY": "مقارنة بالأمس"
+  },
+  "EMPLOYEE_REQUESTS": {
+    "TITLE": "طلبات الموظفين",
+    "DESCRIPTION": "الطلبات المطابقة للحالة المحددة",
+    "BACK": "العودة إلى لوحة التحكم",
+    "EMPTY_TITLE": "لا توجد طلبات",
+    "EMPTY_DESCRIPTION": "لا توجد طلبات موظفين بهذه الحالة حالياً."
+  },
+  "REQUESTS_CHART": {
+    "TITLE": "الطلبات الأكثر استخداماً",
+    "DESCRIPTION": "إحصائيات الطلبات خلال الأشهر الأخيرة",
+    "SERIES": "سلاسل الرسم البياني. حدد سلسلة لإظهارها أو إخفائها.",
+    "ANNUAL_LEAVE": "طلب إجازة سنوية",
+    "LEAVE": "طلب مغادرة",
+    "ADVANCE": "طلب سلفة",
+    "MAINTENANCE": "طلب أمر صيانة",
+    "CLEARANCE": "نموذج إخلاء مسؤولية",
+    "WORK_RESUMPTION": "طلب مباشرة عمل"
+  }
+}

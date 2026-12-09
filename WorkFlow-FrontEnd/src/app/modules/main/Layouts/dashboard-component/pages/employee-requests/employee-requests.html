@@ -1,0 +1,22 @@
+<section class="employee-requests-page">
+  <a class="back-link" routerLink="/dashboard/home">
+    <i class="bi bi-arrow-left" aria-hidden="true"></i>
+    <span>{{ 'EMPLOYEE_REQUESTS.BACK' | translate }}</span>
+  </a>
+
+  <header class="requests-heading">
+    <div class="metric-icon" [ngClass]="statusTone" aria-hidden="true">
+      <i class="bi" [ngClass]="statusIcon"></i>
+    </div>
+    <div>
+      <h1>{{ titleKey | translate }}</h1>
+      <p>{{ 'EMPLOYEE_REQUESTS.DESCRIPTION' | translate }}</p>
+    </div>
+  </header>
+
+  <div class="requests-empty-state">
+    <i class="bi bi-inbox" aria-hidden="true"></i>
+    <h2>{{ 'EMPLOYEE_REQUESTS.EMPTY_TITLE' | translate }}</h2>
+    <p>{{ 'EMPLOYEE_REQUESTS.EMPTY_DESCRIPTION' | translate }}</p>
+  </div>
+</section>

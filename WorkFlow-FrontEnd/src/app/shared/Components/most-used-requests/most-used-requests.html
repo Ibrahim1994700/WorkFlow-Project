@@ -1,0 +1,56 @@
+
+<div class="requests-card">
+
+  <!-- Header -->
+  <div class="card-header">
+
+    <div class="title-section">
+      <div class="title-icon">
+        <i class="pi pi-chart-line"></i>
+      </div>
+
+      <div>
+        <h3>{{ 'REQUESTS_CHART.TITLE' | translate }}</h3>
+        <p>{{ 'REQUESTS_CHART.DESCRIPTION' | translate }}</p>
+      </div>
+    </div>
+
+    <div class="period-badge">
+      <i class="pi pi-calendar"></i>
+      <span>2026</span>
+    </div>
+
+  </div>
+
+  <!-- Custom Legend -->
+  <div class="chart-legend" [attr.aria-label]="'REQUESTS_CHART.SERIES' | translate">
+    @for (item of legendItems; track item.label; let i = $index) {
+      <button
+        type="button"
+        class="legend-item"
+        [class.is-hidden]="!visibleDatasets[i]"
+        [attr.aria-pressed]="visibleDatasets[i]"
+        (click)="toggleDataset(i)"
+      >
+        <span
+          class="legend-dot"
+          [style.background-color]="item.color">
+        </span>
+        <span>{{ item.label | translate }}</span>
+      </button>
+    }
+  </div>
+
+  <!-- Chart -->
+  <div class="chart-container">
+
+    <p-chart
+      type="line"
+      [data]="chartData"
+      [options]="chartOptions"
+      height="290px">
+    </p-chart>
+
+  </div>
+
+</div>

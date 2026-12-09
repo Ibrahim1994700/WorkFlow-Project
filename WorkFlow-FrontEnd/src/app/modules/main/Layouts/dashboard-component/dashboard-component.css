@@ -1,0 +1,29 @@
+:host {
+  display: block;
+}
+
+.dashboard {
+  min-height: calc(100vh - 82px);
+  background: #f2f7fc;
+}
+
+.dashboard-body {
+  display: flex;
+  min-height: calc(100vh - 82px);
+}
+
+.dashboard-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 22px;
+}
+
+@media (max-width: 760px) {
+  .dashboard-body {
+    flex-direction: column;
+  }
+
+  .dashboard-content {
+    padding: 14px;
+  }
+}

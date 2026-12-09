@@ -1,0 +1,40 @@
+   <aside class="sidebar">
+      <div class="sidebar-header">
+        <strong *ngIf="!isCollapsed || isMobileView">{{ 'SIDEBAR.NAVIGATION' | translate }}</strong>
+        <button
+          type="button"
+          class="sidebar-toggle"
+          (click)="toggleSidebar()"
+          [attr.aria-expanded]="isMobileView ? isMobileOpen : !isCollapsed"
+          aria-controls="primary-navigation"
+          [attr.aria-label]="(isMobileView
+            ? (isMobileOpen ? 'SIDEBAR.CLOSE' : 'SIDEBAR.OPEN')
+            : (isCollapsed ? 'SIDEBAR.EXPAND' : 'SIDEBAR.COLLAPSE')) | translate"
+        >
+          <i class="bi" [ngClass]="isMobileView
+            ? (isMobileOpen ? 'bi-x-lg' : 'bi-list')
+            : (isCollapsed ? 'bi-chevron-bar-right' : 'bi-chevron-bar-left')"
+            aria-hidden="true"></i>
+        </button>
+      </div>
+      <nav
+        id="primary-navigation"
+        class="sidebar-nav"
+        [attr.aria-label]="'SIDEBAR.NAVIGATION' | translate"
+      >
+        <a
+          *ngFor="let item of menuItems"
+          [routerLink]="item.routerLink"
+          [attr.title]="item.label | translate"
+          class="nav-item"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+          (click)="closeMobileMenu()"
+        >
+          <i class="bi" [ngClass]="item.icon"></i>
+          <span>{{ item.label | translate }}</span>
+        </a>
+      </nav>
+
+    </aside>
+
