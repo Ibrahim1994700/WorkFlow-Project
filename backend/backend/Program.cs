@@ -24,11 +24,9 @@ builder.Services.AddDbContext<Context>(options =>
 
 builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
 builder.Services.AddScoped<IUsersService, UsersService>();
-builder.Services.AddScoped<ILabServices,  LabService>();
 builder.Services.AddHostedService<KeyRotationService>();
 builder.Services.AddScoped<IJwt, Jwt>();
 builder.Services.AddScoped<IRefreshTokenService, RefreshTokenService>();
-builder.Services.AddScoped<ILabBranches, LabBranches>();
 
 builder.Services.AddScoped<ICustomerCookieService, CustomerCookieService>();
 builder.Services.AddHttpContextAccessor();

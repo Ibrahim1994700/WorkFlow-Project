@@ -17,8 +17,7 @@
           "Microsoft.EntityFrameworkCore.SqlServer": "8.0.0",
           "Microsoft.EntityFrameworkCore.Tools": "8.0.0",
           "RabbitMQ.Client": "7.2.1",
-          "Swashbuckle.AspNetCore": "6.4.0",
-          "labManagementDataBase": "0.0.0.0"
+          "Swashbuckle.AspNetCore": "6.4.0"
         },
         "runtime": {
           "backend.dll": {}
@@ -915,14 +914,6 @@
             "fileVersion": "1.0.0.0"
           }
         }
-      },
-      "labManagementDataBase/0.0.0.0": {
-        "runtime": {
-          "labManagementDataBase.dll": {
-            "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
-          }
-        }
       }
     }
   },
@@ -1366,11 +1357,6 @@
     },
     "DataAccessLayer/1.0.0": {
       "type": "project",
-      "serviceable": false,
-      "sha512": ""
-    },
-    "labManagementDataBase/0.0.0.0": {
-      "type": "reference",
       "serviceable": false,
       "sha512": ""
     }

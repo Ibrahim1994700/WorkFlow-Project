@@ -46,23 +46,6 @@ namespace DataAccessLayer.ContextFolder
                 .WithMany(x => x.RolePermissions)
                 .HasForeignKey(x => x.RoleId);
 
-            modelBuilder.Entity<LabBranchDaysOn>()
-     .HasOne(x => x.LabBranch)
-     .WithMany(x => x.Days)
-     .HasForeignKey(x => x.labBranchId)
-     .OnDelete(DeleteBehavior.Restrict);
-
-            modelBuilder.Entity<LabBranchDaysOn>()
-                .HasOne(x => x.Day)
-                .WithMany(x => x.BranchDays)
-                .HasForeignKey(x => x.DayId)
-                .OnDelete(DeleteBehavior.Restrict);
-
-            modelBuilder.Entity<TimeOfEachLabBranch>()
-                .HasOne(x => x.LabBranchDaysOn)
-                .WithMany(x => x.TimeSlots)
-                .HasForeignKey(x => x.LabBranchDaysOnId)
-                .OnDelete(DeleteBehavior.Restrict);
 
             modelBuilder.Entity<RolePermission>()
                 .HasOne(x => x.Permission)
@@ -111,85 +94,7 @@ namespace DataAccessLayer.ContextFolder
                 .Property(x => x.Id)
                 .ValueGeneratedOnAdd();
 
-            modelBuilder.Entity<TestPreparationRule>()
-               .HasOne(r => r.Test)
-               .WithMany(t => t.PreparationRules)
-               .HasForeignKey(r => r.TestId)
-               .OnDelete(DeleteBehavior.Cascade);
-
-            // Check constraint لمحاكاة rule_type
        
-            modelBuilder.Entity<SampleType>()
-            .HasIndex(x => x.code)
-                        .IsUnique();
-            modelBuilder.Entity<SampleType>()
-               .Property(x => x.ID)
-               .ValueGeneratedOnAdd();
-
-            modelBuilder.Entity<Packages>()
-                .Property(x => x.ID)
-                .ValueGeneratedOnAdd();
-            modelBuilder.Entity<Packages>()
-           .HasIndex(x => x.Slug)
-                       .IsUnique();
-               
-
-            // Configure LabTests relationships
-            modelBuilder.Entity<Packages>()
-                .HasMany(l => l.ListOfTests)
-                .WithMany(b => b.Packages)
-                .UsingEntity(l => l.ToTable("PackageTest"))
-                ;
-
-            modelBuilder.Entity<Packages>()
-              .HasMany(l => l.ListOfbranches)
-              .WithMany(b => b.ListOfPackages)
-              .UsingEntity(l => l.ToTable("PackagesBranches"))
-              ;
-
-            modelBuilder.Entity<ListOfTests>()
-                .HasMany(l => l.branches)
-                .WithMany(t => t.Tests)
-                .UsingEntity(l => l.ToTable("BranchTest"));
-
-          
-
-
-
-
-
-
-
-            modelBuilder.Entity<LabServices>(entity =>
-            {
-                entity.ToTable("LabServices");
-
-                entity.HasKey(s => s.ID);
-
-                entity.Property(s => s.ID).ValueGeneratedOnAdd();
-
-                entity.Property(s => s.Name)
-                      .IsRequired()
-                      .HasMaxLength(150);
-
-                entity.Property(s => s.Description)
-                      .IsRequired()
-                      .HasMaxLength(500);
-
-                entity.Property(s => s.Icon)
-                      .HasMaxLength(50);
-
-
-
-                entity.Property(s => s.IsActive)
-                      .HasDefaultValue(true);
-
-                entity.Property(s => s.DisplayOrder)
-                      .HasDefaultValue(0);
-            });
-
-            // Packages <-> Branches (through PackagesBranches)
-          
 
         
 
@@ -209,19 +114,11 @@ namespace DataAccessLayer.ContextFolder
         }
 
 
-        public DbSet<LabServices>  LabServices { get; set; }
-        public DbSet<Packages> Packages { get; set; }
-        public DbSet<SampleType>  sampleTypes { get; set; }
-        public DbSet<ListOfTests> ListOfTests { get; set; }
-        public DbSet<Branches>  labBranches { get; set; }
+      
     
-        public DbSet<Days> Days { get; set; }
-
-        public DbSet<LabBranchDaysOn> LabBranchDaysOns { get; set; }
-
-        public DbSet<TimeOfEachLabBranch> TimeOfEachLabBranches { get; set; }
+     
         public DbSet<Users> Users { get; set; }
-        public DbSet<TestPreparationRule>  testPreparationRules { get; set; }
+     
 
         public DbSet<SigningKey>  signingKeys { get; set; }
 		public DbSet<Clients>  Clients { get; set; }

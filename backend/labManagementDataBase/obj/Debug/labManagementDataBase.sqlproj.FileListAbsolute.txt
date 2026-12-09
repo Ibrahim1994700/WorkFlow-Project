@@ -4,3 +4,13 @@ C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\bin\Debug\
 C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.sqlproj.AssemblyReference.cache
 C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.dll
 C:\Users\User\Desktop\labManagementRepo\backend\labManagementDataBase\obj\Debug\labManagementDataBase.pdb
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\bin\Debug\labManagementDataBase.dacpac
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\bin\Debug\labManagementDataBase.dll
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\bin\Debug\labManagementDataBase.pdb
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\labManagementDataBase.sqlproj.AssemblyReference.cache
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\Model.xml
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\refactor.xml
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\postdeploy.sql
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\predeploy.sql
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\labManagementDataBase.dll
+C:\Users\developer\Desktop\WorkFlow-Project\backend\labManagementDataBase\obj\Debug\labManagementDataBase.pdb
